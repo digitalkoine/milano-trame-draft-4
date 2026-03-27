@@ -1,0 +1,5 @@
+Data source: JMi data -2.xlsx
+Sheet: updated JMi sample
+Unified data file: data/milano_sites.js
+Languages in file: en, it
+Rows: 54
